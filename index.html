@@ -1,0 +1,1262 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Fx.Renaissance is a premium trading brand focused on signals, mentorship, discipline, education, and long-term financial growth."
+  >
+  <title>Fx.Renaissance | Premium Trading Ecosystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Fx.Renaissance home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+          </span>
+          <span class="brand-copy">
+            <strong>Fx.</strong><em>Renaissance</em>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-panel"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="nav-panel">
+          <ul class="nav-links">
+            <li><a href="#markets">Signals</a></li>
+            <li><a href="#advantages">Why Us</a></li>
+            <li><a href="#platform">Membership</a></li>
+            <li><a href="#macro-investing">Education</a></li>
+            <li><a href="#risk-management">Risk Management</a></li>
+          </ul>
+
+          <div class="nav-right">
+            <a class="login" href="#company">Contact</a>
+            <a class="btn btn-primary" href="#hero-form">Join VIP</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-left" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-right" aria-hidden="true"></div>
+        <div class="hero-beam" aria-hidden="true"></div>
+        <div class="hero-noise" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <div class="live-badge">
+              <span class="live-dot"></span>
+              Premium Trading Access
+            </div>
+
+            <h1>
+              <span class="hero-line">Trade Smarter With</span>
+              <span class="hero-line">A Professional Trading</span>
+              <span class="hero-line hero-line-accent">Community.</span>
+            </h1>
+
+            <p class="hero-text">
+              Get access to premium Forex, Gold &amp; Crypto signals, mentorship, and risk management guidance through
+              Fx.Renaissance.
+            </p>
+
+            <form class="hero-form" id="hero-form">
+              <label class="sr-only" for="email">Email address</label>
+              <input id="email" type="email" placeholder="Enter your email address" required>
+              <button class="btn btn-accent" type="submit">Join VIP Membership</button>
+            </form>
+
+            <p class="form-status" aria-live="polite"></p>
+
+            <div class="hero-meta" aria-label="Highlights">
+              <span>Forex, Gold &amp; Crypto</span>
+              <span>Mentorship access</span>
+              <span>Risk-managed execution</span>
+            </div>
+
+            <div class="hero-bottom-row">
+              <div class="hero-signin-copy">
+                Ready to join the community?
+                <a href="#company">Contact Us &rarr;</a>
+              </div>
+
+              <div class="trust-row">
+                <article class="trust-chip">
+                  <span class="trust-icon shield-icon" aria-hidden="true"></span>
+                  <strong>Premium Signals</strong>
+                </article>
+                <article class="trust-chip">
+                  <span class="trust-icon bolt-icon" aria-hidden="true"></span>
+                  <strong>Mentorship</strong>
+                </article>
+                <article class="trust-chip">
+                  <span class="trust-icon star-icon" aria-hidden="true"></span>
+                  <strong>Discipline First</strong>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-label="Platform overview">
+            <div class="hero-visual-shell">
+              <div class="visual-caption">
+                <span class="visual-caption-line"></span>
+                VIP market intelligence
+              </div>
+
+              <div class="dashboard-card">
+                <div class="dashboard-top">
+                  <div>
+                    <p class="label">VIP Access</p>
+                    <h2>$91</h2>
+                  </div>
+                  <div class="gain-pill">Live</div>
+                </div>
+
+                <div class="stats-row">
+                  <div>
+                    <span>Symbol</span>
+                    <strong>One-Time</strong>
+                  </div>
+                  <div>
+                    <span>Open</span>
+                    <strong>Global</strong>
+                  </div>
+                  <div>
+                    <span>Type</span>
+                    <strong>Signals</strong>
+                  </div>
+                  <div>
+                    <span>Execution</span>
+                    <strong>Instant</strong>
+                  </div>
+                </div>
+              </div>
+
+              <article class="floating-card floating-assets">
+                <strong>VIP</strong>
+                <span>Signals, education, and support</span>
+              </article>
+
+              <article class="floating-card floating-leverage">
+                <strong>1-Time</strong>
+                <span>Affordable premium access</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="ticker-shell" aria-label="Live market ticker">
+        <tv-ticker-tape
+          symbols="FOREXCOM:SPXUSD,FOREXCOM:NSXUSD,FOREXCOM:DJI,FX:EURUSD,BITSTAMP:BTCUSD,BITSTAMP:ETHUSD,CMCMARKETS:GOLD"
+          hide-chart
+          item-size="compact"
+          hover-type="chart"
+          show-hover
+          theme="dark"
+        ></tv-ticker-tape>
+      </div>
+
+      <section class="metrics-band" aria-label="Platform highlights">
+        <div class="section-shell metrics-inner">
+          <article class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 12h4l2.3-6 4.4 12 2.1-6H21"></path>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <strong>$91 <span>One-Time</span></strong>
+              <p>Affordable premium entry</p>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 5v14h16"></path>
+                <path d="M8 15l3-3 3 2 5-6"></path>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <strong>Forex <span>Gold &amp; Crypto</span></strong>
+              <p>Focused market coverage</p>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"></path>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <strong>Signals <span>to Mentorship</span></strong>
+              <p>Premium support ecosystem</p>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8"></circle>
+                <path d="M12 7v5l3 2"></path>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <strong>Global <span>Community</span></strong>
+              <p>Education and trading guidance</p>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 7h16"></path>
+                <path d="M4 17h16"></path>
+                <path d="m7 4-3 3 3 3"></path>
+                <path d="m17 14 3 3-3 3"></path>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <strong>Risk <span>Managed</span></strong>
+              <p>Discipline-led decision making</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="markets-section" id="markets" aria-labelledby="markets-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <div class="section-pill">VIP Membership Highlight</div>
+            <h2 id="markets-title">What Members <span>Receive</span></h2>
+            <p>
+              Fx.Renaissance is a premium trading brand focused on helping traders grow through professional signals,
+              mentorship, education, and long-term consistency.
+            </p>
+          </div>
+
+          <div class="markets-grid">
+            <article class="market-card reveal">
+              <div class="market-icon forex-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 7h10"></path>
+                  <path d="m13 3 4 4-4 4"></path>
+                  <path d="M17 17H7"></path>
+                  <path d="m11 21-4-4 4-4"></path>
+                </svg>
+              </div>
+              <h3>Unlimited Quality Signals</h3>
+              <p>High-quality setups delivered with a structured and premium trading approach.</p>
+              <div class="market-meta">
+                <span>Premium access</span>
+                <em>&rarr;</em>
+              </div>
+            </article>
+
+            <article class="market-card reveal">
+              <div class="market-icon crypto-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3v18"></path>
+                  <path d="M8.5 7.5h5.2a2.8 2.8 0 0 1 0 5.6H9.8"></path>
+                  <path d="M9.2 13.1h5a2.95 2.95 0 0 1 0 5.9H8.7"></path>
+                </svg>
+              </div>
+              <h3>Gold &amp; Forex Setups</h3>
+              <p>Focused opportunities built around clarity, timing, and strong execution structure.</p>
+              <div class="market-meta">
+                <span>Structured setups</span>
+                <em>&rarr;</em>
+              </div>
+            </article>
+
+            <article class="market-card reveal">
+              <div class="market-icon stocks-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M3 12h4l2.5-6 4 12 2-5H21"></path>
+                </svg>
+              </div>
+              <h3>Crypto Calls</h3>
+              <p>Global crypto opportunities supported by market structure and clean trade delivery.</p>
+              <div class="market-meta">
+                <span>24/7 opportunities</span>
+                <em>&rarr;</em>
+              </div>
+            </article>
+
+            <article class="market-card reveal">
+              <div class="market-icon crypto-signal-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 4c2.5 3 4.2 5.3 4.2 8.1A4.2 4.2 0 1 1 7.8 12c0-2.8 1.7-5.1 4.2-8Z"></path>
+                  <path d="M12 9.2v5.6"></path>
+                  <path d="M9.7 12h4.6"></path>
+                </svg>
+              </div>
+              <h3>VIP Telegram Access</h3>
+              <p>Fast communication, signal delivery, and community engagement in one place.</p>
+              <div class="market-meta">
+                <span>Member community</span>
+                <em>&rarr;</em>
+              </div>
+            </article>
+
+            <article class="market-card reveal">
+              <div class="market-icon metals-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3c2.8 3.4 4.8 5.9 4.8 9a4.8 4.8 0 1 1-9.6 0c0-3.1 2-5.6 4.8-9Z"></path>
+                  <path d="M9.4 12.5h5.2"></path>
+                </svg>
+              </div>
+              <h3>Mentorship &amp; Guidance</h3>
+              <p>Support that helps traders build confidence, discipline, and better execution.</p>
+              <div class="market-meta">
+                <span>Growth focused</span>
+                <em>&rarr;</em>
+              </div>
+            </article>
+
+            <article class="market-card reveal">
+              <div class="market-icon etf-bonds-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="5" width="16" height="14" rx="2"></rect>
+                  <path d="M8 10h8"></path>
+                  <path d="M8 14h5"></path>
+                  <path d="M15.5 13.5 17 15l2.5-3"></path>
+                </svg>
+              </div>
+              <h3>Risk Management Training</h3>
+              <p>Professional risk management to support long-term consistency and capital protection.</p>
+              <div class="market-meta">
+                <span>Discipline first</span>
+                <em>&rarr;</em>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="analysis-framework-section" id="analysis-framework" aria-labelledby="analysis-framework-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <div class="section-pill">Core Brand Positioning</div>
+            <h2 id="analysis-framework-title">Why Fx.Renaissance <span>Feels Different</span></h2>
+            <p>
+              Unlike typical signal brands, Fx.Renaissance is positioned around community, consistency, education,
+              discipline, and long-term financial growth.
+            </p>
+          </div>
+
+          <div class="analysis-framework-grid">
+            <article class="analysis-framework-card reveal">
+              <div class="analysis-framework-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M3 16.5 8 11l3.5 3.5L20.5 5"></path>
+                  <path d="M20.5 5H15"></path>
+                  <path d="M20.5 5v5.5"></path>
+                </svg>
+              </div>
+              <h3>Community Building</h3>
+              <p>Members join an ecosystem, not just a signal feed.</p>
+            </article>
+
+            <article class="analysis-framework-card reveal">
+              <div class="analysis-framework-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 18 10 12l4 3 6-7"></path>
+                  <path d="M4 6h5"></path>
+                  <path d="M15 18h5"></path>
+                </svg>
+              </div>
+              <h3>Long-Term Consistency</h3>
+              <p>Focus stays on growth, discipline, and repeatable habits.</p>
+            </article>
+
+            <article class="analysis-framework-card reveal">
+              <div class="analysis-framework-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M5 7h14"></path>
+                  <path d="M5 12h10"></path>
+                  <path d="M5 17h14"></path>
+                  <path d="m17 10 2 2 3-3"></path>
+                </svg>
+              </div>
+              <h3>Risk Management</h3>
+              <p>Capital protection remains central to the entire brand message.</p>
+            </article>
+
+            <article class="analysis-framework-card reveal">
+              <div class="analysis-framework-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M6 6h6v6H6z"></path>
+                  <path d="M12 12h6v6h-6z"></path>
+                  <path d="M12 6h3"></path>
+                  <path d="M6 15v3"></path>
+                </svg>
+              </div>
+              <h3>Trading Education</h3>
+              <p>Signals are supported with learning, guidance, and development.</p>
+            </article>
+
+            <article class="analysis-framework-card reveal">
+              <div class="analysis-framework-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M3 12h4l2-5 4 10 2-4h6"></path>
+                </svg>
+              </div>
+              <h3>Financial Growth Mindset</h3>
+              <p>The offer is framed around long-term progress instead of quick hype.</p>
+            </article>
+
+            <article class="analysis-framework-card reveal">
+              <div class="analysis-framework-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 15l4-4 3 3 7-7"></path>
+                  <path d="M14 7h4v4"></path>
+                </svg>
+              </div>
+              <h3>Premium Yet Affordable Access</h3>
+              <p>A one-time entry creates stronger global accessibility and value.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section" id="advantages" aria-labelledby="features-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <div class="section-pill">Why Choose Fx.Renaissance</div>
+            <h2 id="features-title">Why Serious Traders Choose <span>Fx.Renaissance</span></h2>
+            <p>
+              The brand combines premium access with structure, community, and long-term trading support in a way that
+              feels more trustworthy and more complete.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3 5.5 6v5.6c0 4.2 2.8 8.1 6.5 9.4 3.7-1.3 6.5-5.2 6.5-9.4V6L12 3Z"></path>
+                  <path d="m9.6 11.7 1.7 1.8 3.3-3.7"></path>
+                </svg>
+              </div>
+              <h3>Structured Trading Approach</h3>
+              <p>Signals and guidance are delivered with a more organized and professional process.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="7"></circle>
+                  <path d="M15 9.5c0-1.1-1.1-2-3-2s-3 .9-3 2 1 1.7 3 2 3 1 3 2.2-1.1 2.3-3 2.3-3-.9-3-2.1"></path>
+                  <path d="M12 6.5v11"></path>
+                </svg>
+              </div>
+              <h3>Community-Based Growth</h3>
+              <p>Members grow inside a connected trading environment built around support and consistency.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M8 15 4 11l4-4"></path>
+                  <path d="M16 9 20 13l-4 4"></path>
+                  <path d="M10 14 14 10"></path>
+                </svg>
+              </div>
+              <h3>Long-Term Trading Vision</h3>
+              <p>The offer is positioned for sustainable growth, not just short-term excitement.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M5 6h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-4 3v-3H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"></path>
+                  <path d="M9 11h.01"></path>
+                  <path d="M12 11h.01"></path>
+                  <path d="M15 11h.01"></path>
+                </svg>
+              </div>
+              <h3>Affordable Premium Access</h3>
+              <p>The $91 one-time model creates strong value while still feeling high quality and premium.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="10" width="16" height="10" rx="2"></rect>
+                  <path d="M8 10V7a4 4 0 1 1 8 0v3"></path>
+                  <path d="M9.5 15h5"></path>
+                  <path d="M12 13.5v3"></path>
+                </svg>
+              </div>
+              <h3>Professional Risk Management</h3>
+              <p>Risk guidance helps members trade with more clarity, control, and confidence.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="charts-section" aria-labelledby="charts-title">
+        <div class="section-shell charts-inner">
+          <div class="section-heading section-heading-left reveal">
+            <div class="section-pill">Homepage Visual Focus</div>
+            <h2 id="charts-title">Results, Charts &amp; <span>Market Energy</span></h2>
+            <p>Use live market visuals, trade screenshots, and premium widgets to make the homepage feel active and trustworthy.</p>
+          </div>
+
+          <div class="chart-widget-shell reveal">
+            <div class="advanced-chart-widget">
+              <div class="tradingview-widget-container">
+                <div class="tradingview-widget-container__widget"></div>
+                <script
+                  type="text/javascript"
+                  src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js"
+                  async
+                >
+                  {
+                    "autosize": true,
+                    "symbol": "BTCUSD",
+                    "interval": "D",
+                    "timezone": "Etc/UTC",
+                    "theme": "dark",
+                    "style": "1",
+                    "locale": "en",
+                    "allow_symbol_change": true,
+                    "details": true,
+                    "hotlist": true,
+                    "calendar": false,
+                    "hide_side_toolbar": false,
+                    "hide_top_toolbar": false,
+                    "withdateranges": true
+                  }
+                </script>
+              </div>
+            </div>
+          </div>
+
+          <a class="charts-cta" href="#platform">See results, testimonials, and trust signals that support conversions &rarr;</a>
+        </div>
+      </section>
+
+      <section class="prop-deals-section" aria-labelledby="prop-deals-title">
+        <div class="section-shell">
+          <div class="prop-deals-copy reveal">
+            <div class="section-pill">VIP Membership Highlights</div>
+            <div class="prop-deals-head">
+              <h2 id="prop-deals-title">Simple Pricing. <span>Premium Access.</span></h2>
+            </div>
+            <p class="prop-deals-subcopy">
+              One powerful offer designed to convert faster: premium signals, mentorship, and community access through a one-time VIP membership.
+            </p>
+          </div>
+
+          <div class="vip-pricing-wrap reveal">
+            <article class="vip-pricing-card">
+              <div class="vip-pricing-glow" aria-hidden="true"></div>
+              <div class="vip-pricing-top">
+                <div>
+                  <span class="vip-pricing-badge">Most Popular</span>
+                  <h3>Fx.Renaissance VIP Membership</h3>
+                  <p>
+                    Premium signals, mentorship, and disciplined trading support inside one elevated member experience.
+                  </p>
+                </div>
+                <div class="vip-pricing-price-block">
+                  <span class="vip-pricing-kicker">One-Time Payment</span>
+                  <strong>$91</strong>
+                  <em>USD only</em>
+                </div>
+              </div>
+
+              <div class="vip-pricing-grid">
+                <div class="vip-pricing-item">
+                  <span>01</span>
+                  <div>
+                    <strong>Unlimited Quality Signals</strong>
+                    <p>Forex, Gold, and Crypto setups with clearer execution structure.</p>
+                  </div>
+                </div>
+                <div class="vip-pricing-item">
+                  <span>02</span>
+                  <div>
+                    <strong>VIP Telegram Access</strong>
+                    <p>Private member communication, signal delivery, and support access.</p>
+                  </div>
+                </div>
+                <div class="vip-pricing-item">
+                  <span>03</span>
+                  <div>
+                    <strong>Mentorship &amp; Guidance</strong>
+                    <p>Psychology, discipline, and consistency support for growing traders.</p>
+                  </div>
+                </div>
+                <div class="vip-pricing-item">
+                  <span>04</span>
+                  <div>
+                    <strong>Risk Management Training</strong>
+                    <p>Entry, SL, TP, and capital protection guidance built into the offer.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="vip-pricing-strip">
+                <span>High Value</span>
+                <span>Low Entry Barrier</span>
+                <span>Premium Experience</span>
+                <span>Global Accessibility</span>
+              </div>
+
+              <div class="vip-pricing-actions">
+                <a href="#hero-form" class="btn btn-primary">Join VIP Membership</a>
+                <a href="#company" class="btn btn-secondary">Ask About Access</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="platform-section" id="platform" aria-labelledby="platform-title">
+        <div class="section-shell platform-stack">
+          <div class="platform-copy reveal">
+            <div class="section-pill">Results &amp; Testimonials</div>
+            <h2 id="platform-title">Real Results From <span>Real Community Members</span></h2>
+            <p>
+              This section helps build transparency, trust, and confidence through trading results, winning setups, Telegram proof, and member feedback.
+            </p>
+          </div>
+
+          <div class="platform-benefits reveal">
+            <div class="results-proof-grid">
+              <article class="results-proof-card">
+                <div class="results-proof-top">
+                  <span class="results-proof-kicker">Trading Results</span>
+                  <span class="results-proof-index">01</span>
+                </div>
+                <h3>Winning Trade Setups</h3>
+                <p>Show high-quality wins, clean entries, and disciplined execution examples from Forex, Gold, and Crypto trades.</p>
+                <div class="results-proof-footer">
+                  <span>Forex</span>
+                  <span>Gold</span>
+                  <span>Crypto</span>
+                </div>
+              </article>
+              <article class="results-proof-card">
+                <div class="results-proof-top">
+                  <span class="results-proof-kicker">Telegram Proof</span>
+                  <span class="results-proof-index">02</span>
+                </div>
+                <h3>Community Screenshots</h3>
+                <p>Use real Telegram screenshots to show delivery quality, member interaction, and active signal flow.</p>
+                <div class="results-proof-footer">
+                  <span>Signal delivery</span>
+                  <span>Member trust</span>
+                  <span>Live community</span>
+                </div>
+              </article>
+              <article class="results-proof-card">
+                <div class="results-proof-top">
+                  <span class="results-proof-kicker">Client Feedback</span>
+                  <span class="results-proof-index">03</span>
+                </div>
+                <h3>Success Stories</h3>
+                <p>Add reviews and member experiences that communicate trust, satisfaction, and real value from the ecosystem.</p>
+                <div class="results-proof-footer">
+                  <span>Reviews</span>
+                  <span>Testimonials</span>
+                  <span>Trust signals</span>
+                </div>
+              </article>
+              <article class="results-proof-card">
+                <div class="results-proof-top">
+                  <span class="results-proof-kicker">Monthly Highlights</span>
+                  <span class="results-proof-index">04</span>
+                </div>
+                <h3>Performance &amp; Growth</h3>
+                <p>Highlight community growth, strong weeks, performance snapshots, and brand credibility in a premium layout.</p>
+                <div class="results-proof-footer">
+                  <span>Growth</span>
+                  <span>Engagement</span>
+                  <span>Credibility</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="risk-section" id="risk-management" aria-labelledby="risk-title">
+        <div class="section-shell">
+          <div class="risk-layout">
+            <div class="risk-copy reveal">
+              <div class="section-pill">Mentorship &amp; Education</div>
+              <h2 id="risk-title">Learn Trading With <span>Proper Guidance &amp; Discipline.</span></h2>
+              <p class="risk-lead">
+                Fx.Renaissance focuses on helping traders understand the market through mentorship, psychology training, and risk management education.
+              </p>
+              <p class="risk-support">Members receive guidance built around consistency, discipline, and long-term improvement.</p>
+              <a class="risk-link" href="#macro-investing">See how guidance and education support better trading</a>
+            </div>
+
+            <div class="risk-stack reveal">
+              <article class="risk-item">
+                <span class="risk-index">01</span>
+                <div class="risk-item-copy">
+                  <h3>Trading Psychology</h3>
+                  <p>Build emotional discipline and better decision-making under market pressure.</p>
+                </div>
+              </article>
+
+              <article class="risk-item">
+                <span class="risk-index">02</span>
+                <div class="risk-item-copy">
+                  <h3>Discipline Building</h3>
+                  <p>Develop more patience, structure, and consistency in execution.</p>
+                </div>
+              </article>
+
+              <article class="risk-item">
+                <span class="risk-index">03</span>
+                <div class="risk-item-copy">
+                  <h3>Risk Management</h3>
+                  <p>Learn how to protect capital while staying aligned with long-term growth.</p>
+                </div>
+              </article>
+
+              <article class="risk-item">
+                <span class="risk-index">04</span>
+                <div class="risk-item-copy">
+                  <h3>Market Understanding</h3>
+                  <p>Receive clearer guidance on how the market behaves and how to approach it with confidence.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="risk-strip reveal" aria-label="Risk priorities">
+            <span>Psychology training</span>
+            <span>Long-term consistency</span>
+            <span>Risk-managed mindset</span>
+            <span>Guided discipline building</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="macro-section" id="macro-investing" aria-labelledby="macro-title">
+        <div class="section-shell">
+          <div class="macro-copy reveal">
+            <div class="section-pill">About, Insights &amp; Support</div>
+            <h2 id="macro-title">Build The Bigger <span>Brand Picture</span></h2>
+            <p>
+              Use this section to support the brand story, publish market insights, show education content, and provide strong support pathways for users.
+            </p>
+          </div>
+
+          <div class="macro-tabs reveal" role="tablist" aria-label="Macro and investing panels">
+            <button class="macro-tab is-active" type="button" role="tab" aria-selected="true" data-macro-tab="calendar">About</button>
+            <button class="macro-tab" type="button" role="tab" aria-selected="false" data-macro-tab="inflation">Blog</button>
+            <button class="macro-tab" type="button" role="tab" aria-selected="false" data-macro-tab="bonds">Contact</button>
+            <button class="macro-tab" type="button" role="tab" aria-selected="false" data-macro-tab="outlook">Future Vision</button>
+          </div>
+
+          <div class="macro-panel-shell reveal">
+            <article class="macro-panel is-active" data-macro-panel="calendar" role="tabpanel">
+              <div class="macro-panel-copy">
+                <h3>The Vision Behind Fx.Renaissance</h3>
+                <p>
+                  Fx.Renaissance was created with the vision of building a strong global trading community focused on education, consistency, and financial growth.
+                </p>
+                <ul class="macro-points">
+                  <li>Brand story and founder vision</li>
+                  <li>Mission and purpose clarity</li>
+                  <li>Long-term goals and scale</li>
+                  <li>Community building focus</li>
+                </ul>
+              </div>
+
+              <div class="macro-widget-card">
+                <div class="macro-insight-card">
+                  <div class="macro-insight-top">
+                    <span class="macro-insight-kicker">About Brand</span>
+                    <span class="macro-insight-index">01</span>
+                  </div>
+                  <h4>Brand Story</h4>
+                  <p>Fx.Renaissance was built to create a premium trading ecosystem centered on trust, education, consistency, and long-term financial growth.</p>
+                  <div class="macro-insight-grid">
+                    <span>Founder vision</span>
+                    <span>Mission clarity</span>
+                    <span>Global ambition</span>
+                    <span>Community focus</span>
+                  </div>
+                  <div class="macro-insight-strip">
+                    <span>Premium identity</span>
+                    <span>Long-term trust</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="macro-panel" data-macro-panel="inflation" role="tabpanel" hidden>
+              <div class="macro-panel-copy">
+                <h3>Market Insights &amp; Trading Education</h3>
+                <p>
+                  Stay updated with Forex analysis, Gold market insights, trading psychology content, and educational resources designed to help traders improve over time.
+                </p>
+                <ul class="macro-points">
+                  <li>Forex analysis</li>
+                  <li>Gold market updates</li>
+                  <li>Crypto insights</li>
+                  <li>Weekly outlook and education</li>
+                </ul>
+              </div>
+
+              <div class="macro-widget-card">
+                <div class="macro-insight-card">
+                  <div class="macro-insight-top">
+                    <span class="macro-insight-kicker">Insight Engine</span>
+                    <span class="macro-insight-index">02</span>
+                  </div>
+                  <h4>Content Strategy</h4>
+                  <p>Use this section for Forex analysis, Gold updates, crypto insights, psychology lessons, and educational posts that strengthen SEO and authority.</p>
+                  <div class="macro-insight-grid">
+                    <span>Forex analysis</span>
+                    <span>Gold insights</span>
+                    <span>Crypto outlooks</span>
+                    <span>Trading education</span>
+                  </div>
+                  <div class="macro-insight-strip">
+                    <span>SEO growth</span>
+                    <span>Authority building</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="macro-panel" data-macro-panel="bonds" role="tabpanel" hidden>
+              <div class="macro-panel-copy">
+                <h3>Get In Touch With Fx.Renaissance</h3>
+                <p>
+                  For support, business inquiries, collaborations, or membership assistance, users can connect through Telegram, email, or the contact form.
+                </p>
+                <ul class="macro-points">
+                  <li>Telegram support</li>
+                  <li>Email assistance</li>
+                  <li>Business collaboration inquiries</li>
+                  <li>Social media connection</li>
+                </ul>
+              </div>
+
+              <div class="macro-widget-card">
+                <div class="macro-insight-card">
+                  <div class="macro-insight-top">
+                    <span class="macro-insight-kicker">Support Layer</span>
+                    <span class="macro-insight-index">03</span>
+                  </div>
+                  <h4>Support Channels</h4>
+                  <p>Present the brand as responsive and professional with clear Telegram support, email contact, collaboration handling, and member assistance flow.</p>
+                  <div class="macro-insight-grid">
+                    <span>Telegram support</span>
+                    <span>Email help</span>
+                    <span>Business inquiries</span>
+                    <span>Social links</span>
+                  </div>
+                  <div class="macro-insight-strip">
+                    <span>Fast response</span>
+                    <span>Global support</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="macro-panel" data-macro-panel="outlook" role="tabpanel" hidden>
+              <div class="macro-panel-copy">
+                <h3>Premium Global Ecosystem Vision</h3>
+                <p>
+                  The long-term vision is to grow Fx.Renaissance into a recognizable global brand that combines signals, mentorship, education, discipline, and community.
+                </p>
+                <ul class="macro-points">
+                  <li>User dashboard and automation</li>
+                  <li>AI trading tools and academy</li>
+                  <li>Affiliate and app expansion</li>
+                  <li>Global trading community ecosystem</li>
+                </ul>
+              </div>
+
+              <div class="macro-widget-card">
+                <div class="macro-insight-card">
+                  <div class="macro-insight-top">
+                    <span class="macro-insight-kicker">Future Scale</span>
+                    <span class="macro-insight-index">04</span>
+                  </div>
+                  <h4>Scaling Roadmap</h4>
+                  <p>Show the long-term expansion path clearly: dashboards, automation, AI tools, affiliate systems, academy modules, and a larger member ecosystem.</p>
+                  <div class="macro-insight-grid">
+                    <span>User dashboard</span>
+                    <span>AI trading tools</span>
+                    <span>Affiliate system</span>
+                    <span>Mobile app roadmap</span>
+                  </div>
+                  <div class="macro-insight-strip">
+                    <span>Expansion ready</span>
+                    <span>Global ecosystem</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-section" id="services" aria-labelledby="services-title">
+        <div class="section-shell services-layout">
+          <div class="services-copy reveal">
+            <div class="section-pill">VIP Signals Page</div>
+            <h2 id="services-title">Services <span>Overview</span></h2>
+            <p class="services-lead">
+              Premium trading signals designed for serious traders.
+            </p>
+            <p class="services-support">
+              Receive high-quality Forex, Gold, and Crypto trading setups with proper entry, stop loss, take profit, and risk management guidance.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <div class="service-icon service-icon-prop" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3 5 6v6c0 4.4 2.9 7.7 7 9 4.1-1.3 7-4.6 7-9V6l-7-3Z"></path>
+                  <path d="m9.5 12 1.7 1.7 3.3-3.8"></path>
+                </svg>
+              </div>
+              <span class="service-index">01</span>
+              <h3>Daily Trading Opportunities</h3>
+              <p>Consistent premium setups delivered to help members act with more clarity.</p>
+              <button class="service-btn" type="button">Explore Service</button>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-icon service-icon-analysis" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 19h16"></path>
+                  <path d="M7 15 10.5 11.5 13.5 14l4.5-6"></path>
+                  <path d="M18 8h-3"></path>
+                </svg>
+              </div>
+              <span class="service-index">02</span>
+              <h3>Professional Analysis</h3>
+              <p>Each signal is supported by structured analysis and a more disciplined approach.</p>
+              <button class="service-btn" type="button">Explore Service</button>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-icon service-icon-outlook" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 12h6"></path>
+                  <path d="M14 12h6"></path>
+                  <path d="m12 5 4 7-4 7-4-7 4-7Z"></path>
+                </svg>
+              </div>
+              <span class="service-index">03</span>
+              <h3>Risk Management</h3>
+              <p>Clear entry, stop loss, take profit, and risk guidance help build consistency.</p>
+              <button class="service-btn" type="button">Explore Service</button>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-icon service-icon-macro" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3v18"></path>
+                  <path d="M5 8h5"></path>
+                  <path d="M5 16h5"></path>
+                  <path d="M14 8h5"></path>
+                  <path d="M14 16h5"></path>
+                </svg>
+              </div>
+              <span class="service-index">04</span>
+              <h3>VIP Telegram Community</h3>
+              <p>Members receive faster access, communication, and community-driven support.</p>
+              <button class="service-btn" type="button">Explore Service</button>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-icon service-icon-risk" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 4v16"></path>
+                  <path d="M7 9h8"></path>
+                  <path d="M7 15h5"></path>
+                </svg>
+              </div>
+              <span class="service-index">05</span>
+              <h3>Market Coverage</h3>
+              <p>Forex, Gold, and Crypto opportunities positioned in a structured premium service.</p>
+              <button class="service-btn" type="button">Explore Service</button>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-icon service-icon-finance" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="5" width="16" height="14" rx="2"></rect>
+                  <path d="M4 10h16"></path>
+                  <path d="M8 15h4"></path>
+                </svg>
+              </div>
+              <span class="service-index">06</span>
+              <h3>Confidence &amp; Consistency</h3>
+              <p>Our goal is not just to provide trades, but to help traders build confidence and consistency.</p>
+              <button class="service-btn" type="button">Explore Service</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section class="resources-section" id="resources" aria-labelledby="resources-title">
+        <div class="section-shell resources-layout">
+          <div class="resources-copy reveal">
+            <div class="section-pill">Resources &amp; Education</div>
+            <h2 id="resources-title">Beyond the trade <span>platform</span></h2>
+
+            <div class="resources-list">
+              <article class="resource-card">
+                <div class="resource-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 18V6"></path>
+                    <path d="M4 18h16"></path>
+                    <path d="m7 14 3-4 3 3 4-6"></path>
+                  </svg>
+                </div>
+                <div class="resource-copy-block">
+                  <h3>Market outlook desk</h3>
+                  <p>Forward-looking commentary on market structure, session bias, and the bigger directional picture.</p>
+                </div>
+              </article>
+
+              <article class="resource-card">
+                <div class="resource-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M5 5h14v14H5z"></path>
+                    <path d="M9 15V9"></path>
+                    <path d="M12 15v-4"></path>
+                    <path d="M15 15v-7"></path>
+                  </svg>
+                </div>
+                <div class="resource-copy-block">
+                  <h3>Daily market research</h3>
+                  <p>Pre-market briefings, technical setups, and economic-calendar context built for active traders.</p>
+                </div>
+              </article>
+
+              <article class="resource-card">
+                <div class="resource-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 5h7a3 3 0 0 1 3 3v11H7a3 3 0 0 0-3 3Z"></path>
+                    <path d="M20 5h-7a3 3 0 0 0-3 3v11h7a3 3 0 0 1 3 3Z"></path>
+                  </svg>
+                </div>
+                <div class="resource-copy-block">
+                  <h3>Education library</h3>
+                  <p>Learn technical analysis, patterns, fractals, market structure, and practical trading process.</p>
+                </div>
+              </article>
+
+              <article class="resource-card">
+                <div class="resource-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+                    <path d="M3 10h18"></path>
+                    <path d="M7 15h4"></path>
+                  </svg>
+                </div>
+                <div class="resource-copy-block">
+                  <h3>Economy &amp; inflation breakdowns</h3>
+                  <p>Understand how rates, inflation, and macro drivers feed directly into price action and positioning.</p>
+                </div>
+              </article>
+
+              <article class="resource-card">
+                <div class="resource-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="7" y="2.5" width="10" height="19" rx="2"></rect>
+                    <path d="M11 18h2"></path>
+                  </svg>
+                </div>
+                <div class="resource-copy-block">
+                  <h3>Investor guidance</h3>
+                  <p>Clear frameworks for investing, money management, and organizing capital across market opportunities.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="resources-widget reveal">
+            <div class="economic-widget-shell">
+              <div class="tradingview-widget-container">
+                <div class="tradingview-widget-container__widget"></div>
+                <div class="tradingview-widget-copyright">
+                  <a href="https://www.tradingview.com/economic-calendar/" rel="noopener nofollow" target="_blank">
+                    <span class="blue-text">Economic Calendar</span>
+                  </a>
+                  <span class="trademark"> by TradingView</span>
+                </div>
+                <script
+                  type="text/javascript"
+                  src="https://s3.tradingview.com/external-embedding/embed-widget-events.js"
+                  async
+                >
+                  {
+                    "colorTheme": "dark",
+                    "isTransparent": false,
+                    "locale": "en",
+                    "countryFilter": "ar,au,br,ca,cn,fr,de,in,id,it,jp,kr,mx,ru,sa,za,tr,gb,us,eu",
+                    "importanceFilter": "0,1",
+                    "width": "100%",
+                    "height": "100%"
+                  }
+                </script>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="final-cta-section" aria-labelledby="final-cta-title">
+        <div class="section-shell">
+          <div class="final-cta-card reveal">
+            <div class="section-pill">Final CTA</div>
+            <h2 id="final-cta-title">Ready to Join A <span>Premium Trading Ecosystem?</span></h2>
+            <p>
+              Join Fx.Renaissance for premium signals, mentorship, education, discipline, and long-term trading support through one strong global brand.
+            </p>
+
+            <div class="final-cta-actions">
+              <a href="#hero-form" class="btn btn-primary">Join VIP Membership Today</a>
+              <a href="#company" class="btn btn-secondary">Get In Touch</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="copy-toast" aria-live="polite" aria-atomic="true" hidden>
+      <span class="copy-toast-dot" aria-hidden="true"></span>
+      <span class="copy-toast-text">Code copied</span>
+    </div>
+
+    <footer class="site-footer" id="company" aria-labelledby="footer-title">
+      <div class="section-shell footer-inner">
+        <div class="footer-top">
+          <div class="footer-branding">
+            <a class="footer-logo" href="#top" aria-label="Fx.Renaissance home">
+              <span class="footer-logo-mark" aria-hidden="true">
+                <span></span>
+              </span>
+              <span class="footer-logo-copy" id="footer-title">
+                <strong>Fx.</strong><em>Renaissance</em>
+              </span>
+            </a>
+
+            <p class="footer-copy">
+              A premium trading brand focused on signals, mentorship, discipline, education, and long-term financial growth.
+            </p>
+
+            <div class="footer-contact">
+              <a href="mailto:support@fxrenaissance.com">support@fxrenaissance.com</a>
+              <p>Telegram, Email, and VIP Member Support</p>
+            </div>
+          </div>
+
+          <div class="footer-grid">
+            <div class="footer-column">
+              <h3>Quick Links</h3>
+              <a href="#markets">VIP Membership</a>
+              <a href="#advantages">Why Choose Us</a>
+              <a href="#platform">Pricing</a>
+              <a href="#hero-form">Join VIP</a>
+              <a href="#company">Contact Support</a>
+            </div>
+
+            <div class="footer-column">
+              <h3>Services</h3>
+              <a href="#markets">Forex Signals</a>
+              <a href="#markets">Gold Setups</a>
+              <a href="#markets">Crypto Calls</a>
+              <a href="#risk-management">Mentorship Access</a>
+              <a href="#risk-management">Risk Management</a>
+            </div>
+
+            <div class="footer-column footer-column-stack">
+              <h3>Company</h3>
+              <a href="#macro-investing">About Fx.Renaissance</a>
+              <a href="#macro-investing">Market Insights</a>
+              <a href="#macro-investing">Trading Education</a>
+              <a href="#hero-form">Start Membership</a>
+
+              <h3 class="footer-subheading">Legal</h3>
+              <a href="#">Terms and Conditions</a>
+              <a href="#">Risk Disclaimer</a>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Refund Policy</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            <strong>Risk Warning:</strong> Trading financial instruments involves significant risk and may not be suitable
+            for all users. Consider your goals, financial situation, and risk tolerance before acting on any signal or market view.
+          </p>
+          <p>
+            Fx.Renaissance is being built as the trust center of the business, the client acquisition engine, the automation system,
+            and the long-term foundation for global scaling.
+          </p>
+        </div>
+
+        <div class="footer-legal-bar">
+          <p>&copy; Fx.Renaissance 2026. All rights reserved.</p>
+          <div class="footer-payments" aria-hidden="true">
+            <span>SecureCode</span>
+            <span>Skrill</span>
+            <span>Visa</span>
+            <span>Neteller</span>
+          </div>
+          <div class="footer-mini-links">
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+            <a href="#">Risk</a>
+            <a href="mailto:support@fxrenaissance.com">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="script.js"></script>
+  <script type="module" src="https://widgets.tradingview-widget.com/w/en/tv-ticker-tape.js"></script>
+</body>
+</html>
